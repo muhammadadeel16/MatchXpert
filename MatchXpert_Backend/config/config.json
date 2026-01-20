@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "matchxpe_adeel",
+    "password": "Adeel@123@@#",
+    "database": "matchxpe_production",
+    "host": "s12786.usc1.stableserver.net",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": null,
+    "database": "database_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "matchxpe_adeel",
+    "password": "Adeel@123@@#",
+    "database": "matchxpe_production",
+    "host": "s12786.usc1.stableserver.net",
+    "dialect": "mysql"
+  }
+}

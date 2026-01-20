@@ -1,0 +1,27 @@
+{
+  "name": "matchxpert-webhook",
+  "version": "1.0.0",
+  "description": "Stripe Webhook Handler for MatchXpert Credit System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
+  },
+  "keywords": [
+    "stripe",
+    "webhook",
+    "payment"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "stripe": "^14.10.0",
+    "dotenv": "^16.3.1",
+    "mysql2": "^3.6.5",
+    "sequelize": "^6.35.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
