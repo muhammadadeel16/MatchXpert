@@ -1,5 +1,5 @@
 
 # Environment files
 
-config.bat
 node_modules
+.vscode/
